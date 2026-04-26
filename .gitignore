@@ -1,0 +1,18 @@
+# Go build outputs
+/hysteron
+/hysteronussy
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Coverage and temporary files
+coverage.out
+*.coverprofile
+/tmp/
+
+# Dependency/vendor cache if explicitly created
+vendor/
